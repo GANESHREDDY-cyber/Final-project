@@ -24,18 +24,21 @@ function App() {
       </nav>
 
       {currentPage === 'landing' && (
-        <div className="landing-page">
-          <div className="landing-content">
-            <h1>Paradise Nursery</h1>
-            <p>
-              Bring the beauty of nature into your home. Explore our handpicked collection
-              of stunning house plants — sustainably grown and delivered with care.
-            </p>
-            <button className="get-started-btn" onClick={() => setCurrentPage('products')}>
-              Get Started
-            </button>
+        <>
+          <div className="landing-page">
+            <div className="landing-content">
+              <h1>Paradise Nursery</h1>
+              <p>
+                Bring the beauty of nature into your home. Explore our handpicked collection
+                of stunning house plants — sustainably grown and delivered with care.
+              </p>
+              <button className="get-started-btn" onClick={() => setCurrentPage('products')}>
+                Get Started
+              </button>
+            </div>
           </div>
-        </div>
+          <AboutUs />
+        </>
       )}
 
       {currentPage === 'about' && <AboutUs />}
